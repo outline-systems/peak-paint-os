@@ -7,6 +7,7 @@ Custom browser-based business operations system built for a trade contractor.
 Peak Paint OS brings core office and field workflows into one application, including:
 
 - Quoting and tendering
+- Excel-compatible CSV import/export templates for tender details, drawings/scope notes, scope, breakdown, task planning/programme, quote summary and paint specs; imports replace only the selected section
 - Rates and pricing libraries
 - Project scheduling
 - Health & safety workflows
